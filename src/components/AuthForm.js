@@ -9,6 +9,7 @@ const AuthForm = ({ setToken }) => {
   const [confirmPassword, setConfirmPassword] = useState("");
   const [message, setMessage] = useState("");
 
+  // Register
   const handleRegister = async (e) => {
     e.preventDefault();
     if (password !== confirmPassword) {
@@ -25,6 +26,7 @@ const AuthForm = ({ setToken }) => {
     }
   };
 
+  // Login
   const handleLogin = async (e) => {
     e.preventDefault();
     try {

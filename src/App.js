@@ -12,6 +12,7 @@ function App() {
   const [token, setToken] = useState(localStorage.getItem("token"));
   const [sidebarOpen, setSidebarOpen] = useState(false);
 
+  // Logout handler
   const handleLogout = () => {
     localStorage.removeItem("token");
     setToken(null);
@@ -20,8 +21,10 @@ function App() {
   return (
     <Router>
       {!token ? (
+        // Show login/register form if no token
         <AuthForm setToken={setToken} />
       ) : (
+        // Show main app if token exists
         <div className="app-container">
           {/* Sidebar */}
           <div
@@ -29,7 +32,7 @@ function App() {
             onMouseEnter={() => setSidebarOpen(true)}
             onMouseLeave={() => setSidebarOpen(false)}
           >
-            <div className="sidebar-logo">Wings Cafe</div>
+            <div className="sidebar-logo">☕ Wings Cafe</div>
             <nav className="sidebar-links">
               <Link to="/" className="sidebar-link">Dashboard</Link>
               <Link to="/stock" className="sidebar-link">Stock Management</Link>
