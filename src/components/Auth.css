@@ -1,0 +1,144 @@
+/* Wrapper */
+.auth-wrapper-new {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  font-family: "Poppins", sans-serif;
+}
+
+/* Card */
+.auth-card-new {
+  display: flex;
+  width: 700px;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+  background: #fff;
+  animation: slideFade 0.6s ease;
+}
+
+/* Left Panel */
+.auth-panel {
+  flex: 1;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: #fff;
+  padding: 40px 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+
+.auth-panel h2 {
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.auth-panel p {
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+.auth-panel .switch-view p {
+  font-size: 13px;
+}
+
+.auth-panel .switch-view span {
+  cursor: pointer;
+  font-weight: bold;
+  color: #ffdd59;
+  transition: 0.3s;
+}
+
+.auth-panel .switch-view span:hover {
+  text-decoration: underline;
+}
+
+/* Form container */
+.auth-form-container {
+  flex: 1;
+  padding: 40px 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Input floating labels */
+.input-group {
+  position: relative;
+  margin: 20px 0;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px 12px 12px 0;
+  border: none;
+  border-bottom: 2px solid #ddd;
+  font-size: 15px;
+  outline: none;
+  transition: all 0.3s;
+  background: transparent;
+}
+
+.input-group label {
+  position: absolute;
+  top: 12px;
+  left: 0;
+  pointer-events: none;
+  transition: 0.3s;
+  color: #aaa;
+}
+
+.input-group input:focus + label,
+.input-group input:not(:placeholder-shown) + label {
+  top: -8px;
+  font-size: 12px;
+  color: #6a11cb;
+}
+
+/* Button */
+.btn-primary {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: #fff;
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.btn-primary:hover {
+  transform: scale(1.05);
+}
+
+/* Message */
+.message {
+  margin-top: 12px;
+  font-size: 13px;
+  color: #e74c3c;
+  font-weight: 500;
+  text-align: center;
+}
+
+/* Animation */
+@keyframes slideFade {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .auth-card-new {
+    flex-direction: column;
+    width: 90%;
+  }
+  .auth-panel, .auth-form-container {
+    padding: 30px 20px;
+  }
+}

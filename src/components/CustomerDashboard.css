@@ -1,0 +1,118 @@
+.customer-dashboard {
+  padding: 30px;
+  background: #f6f8fb;
+  min-height: 80vh;
+}
+
+.customer-dashboard h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #1f2d3d;
+  font-size: 28px;
+}
+
+.customer-container {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.customer-form-card,
+.customer-list-card {
+  background: white;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+  width: 400px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.customer-form-card:hover,
+.customer-list-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+.customer-form-card h3,
+.customer-list-card h3 {
+  margin-bottom: 20px;
+  color: #007bff;
+  text-align: center;
+}
+
+.customer-form-card input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  transition: border 0.3s;
+}
+
+.customer-form-card input:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 12px;
+  background: #007bff;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.submit-btn:hover {
+  background: #0056b3;
+}
+
+.message {
+  margin-top: 15px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.table-wrapper {
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead {
+  background: #007bff;
+  color: white;
+}
+
+th, td {
+  padding: 12px 10px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+tr:hover {
+  background: #eaf2ff;
+}
+
+.actions button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  margin-right: 8px;
+  font-size: 16px;
+  color: #555;
+  transition: color 0.3s;
+}
+
+.actions button:hover {
+  color: #007bff;
+}
